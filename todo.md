@@ -73,3 +73,6 @@
 
 ## New Feature Request
 - [x] Add funding/sustainability model page explaining how ENAMTILA makes money
+
+## New Feature Request
+- [x] Create Couchsurfing/Artist Hosting page with forms for travelers and hosts

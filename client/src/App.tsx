@@ -13,6 +13,7 @@ import Marketplace from "./pages/Marketplace";
 import Events from "./pages/Events";
 import Community from "./pages/Community";
 import Support from "./pages/Support";
+import Couchsurfing from "./pages/Couchsurfing";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -27,6 +28,7 @@ function Router() {
       <Route path="/events" component={Events} />
       <Route path="/community" component={Community} />
       <Route path="/support" component={Support} />
+      <Route path="/couchsurfing" component={Couchsurfing} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
