@@ -67,3 +67,6 @@
 - [ ] Fix bugs
 - [ ] Create checkpoint
 - [ ] Deploy to production
+
+## New Feature Request
+- [x] Add interactive Google Map to Tents page showing all 20 global locations
