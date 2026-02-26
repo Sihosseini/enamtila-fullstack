@@ -4,13 +4,27 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import Landing from "./pages/Landing";
 import Home from "./pages/Home";
+import Gallery from "./pages/Gallery";
+import Practitioners from "./pages/Practitioners";
+import Tents from "./pages/Tents";
+import Marketplace from "./pages/Marketplace";
+import Events from "./pages/Events";
+import Community from "./pages/Community";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/"} component={Landing} />
+      <Route path="/home" component={Home} />
+      <Route path="/gallery" component={Gallery} />
+      <Route path="/practitioners" component={Practitioners} />
+      <Route path="/tents" component={Tents} />
+      <Route path="/marketplace" component={Marketplace} />
+      <Route path="/events" component={Events} />
+      <Route path="/community" component={Community} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -27,7 +41,7 @@ function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider
-        defaultTheme="light"
+        defaultTheme="dark"
         // switchable
       >
         <TooltipProvider>
