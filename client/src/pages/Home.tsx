@@ -185,6 +185,9 @@ export default function Home() {
           <Button size="lg" asChild className="bg-primary hover:bg-primary/90">
             <Link href="/community">Become a Member</Link>
           </Button>
+          <Button size="lg" variant="outline" asChild className="border-primary hover:bg-primary/10">
+            <Link href="/support">Support ENAMTILA</Link>
+          </Button>
           <Button size="lg" variant="outline" asChild className="border-primary/30">
             <Link href="/couchsurfing">Host or Stay</Link>
           </Button>

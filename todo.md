@@ -70,3 +70,6 @@
 
 ## New Feature Request
 - [x] Add interactive Google Map to Tents page showing all 20 global locations
+
+## New Feature Request
+- [x] Add funding/sustainability model page explaining how ENAMTILA makes money
